@@ -76,9 +76,9 @@ CLOUDFLARED = os.environ.get("CLOUDFLARED", r"C:\Program Files (x86)\cloudflared
 # lags ~1s). ~2.5 Mbps keeps it responsive; lower it if the relay is slow.
 MAX_BITRATE_KBPS = int(os.environ.get("MAX_BITRATE_KBPS", "2500"))
 
-TURN_URL = os.environ.get("TURN_URL")           # e.g. turn:turn.example.com:3478
-TURN_USER = os.environ.get("TURN_USER")
-TURN_PASS = os.environ.get("TURN_PASS")
+TURN_URL = os.environ.get("turn:129.146.186.12:3478?transport=udp")           # e.g. turn:turn.example.com:3478
+TURN_USER = os.environ.get("remote")
+TURN_PASS = os.environ.get("B!GPuppy1234567890987654321")
 
 # Make the process DPI-aware so screen capture, cursor position and pyautogui
 # all agree on physical pixels (otherwise the drawn cursor and clicks drift on
