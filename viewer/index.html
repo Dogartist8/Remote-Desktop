@@ -800,6 +800,7 @@ function toggleFullscreen() {
 // (use it with the "Force relay" toggle on). Regenerate these in your Metered
 // dashboard if the quota gets abused.
 const ICE = [
+  { urls: "turn:YOUR_PUBLIC_IP:3478?transport=udp", username: "remote", credential: "your-turn-password" }
   { urls: "stun:stun.relay.metered.ca:80" },
   { urls: "turn:global.relay.metered.ca:80", username: "36292581ea281c3ca146486f", credential: "VOadz1IOJqzHUZRa" },
   { urls: "turn:global.relay.metered.ca:80?transport=tcp", username: "36292581ea281c3ca146486f", credential: "VOadz1IOJqzHUZRa" },
